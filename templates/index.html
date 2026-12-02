@@ -17,7 +17,6 @@
     <!-- Cabeçalho: identidade do protótipo, estilizada pela classe .topbar. -->
     <header class="topbar">
       <div class="brand"><span class="brand-icon">◈</span> <span>Estante<span class="brand-dot">.</span></span></div>
-      <div class="top-tag">PROTÓTIPO · PYTHON + VISÃO COMPUTACIONAL</div>
       <div class="account-actions"><a href="{{ url_for('api.sobre_ods') }}">Sobre o projeto</a><span>Conta: {{ usuario.nome }}</span><form method="post" action="{{ url_for('api.logout') }}"><input type="hidden" name="csrf_token" value="{{ session.csrf_token }}"><button class="btn btn-secondary" type="submit">Sair</button></form></div>
     </header>
     <main>
