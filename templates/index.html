@@ -160,12 +160,14 @@
             <div class="recommend-list" id="recommend-results"></div>
             <!-- Preferências: interesses voluntários são privados e influenciam consultas futuras de recomendação. -->
             <form id="preference-form" class="preference-form">
-              <label>Interesse para recomendações
+              <label>Tipo de interesse
                 <select id="preference-category"><option value="assunto">Assunto</option><option value="genero">Gênero</option></select>
               </label>
-              <input id="preference-value" maxlength="160" required placeholder="Ex.: ficção científica" aria-label="Nome do interesse">
               <label>Intensidade
                 <select id="preference-level"><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option><option value="4">4</option><option value="5">5</option></select>
+              </label>
+              <label class="preference-value-field">Assunto ou gênero desejado
+                <input id="preference-value" maxlength="160" required placeholder="Ex.: ficção científica">
               </label>
               <button class="btn btn-secondary" type="submit">Salvar interesse</button>
             </form>

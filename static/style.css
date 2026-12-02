@@ -775,7 +775,8 @@ footer a {
 .book-progress-fill { display:block; height:100%; border-radius:inherit; background:var(--accent) }
 .reading-status { color:var(--muted); font-size:11px }
 .goal-actions { display:flex; justify-content:flex-end; gap:8px; margin-top:12px }
-.preference-form { grid-template-columns:minmax(0,1fr) minmax(0,1fr) 90px auto; margin-top:22px }
+.preference-form { grid-template-columns:repeat(2,minmax(0,1fr)); margin-top:22px }
+.preference-value-field,.preference-form>button { grid-column:1 / -1 }
 .preference-row { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:9px 10px; border:1px solid var(--border); border-radius:9px; color:var(--muted); font-size:12px }
 .progress-form { margin-top:24px; padding-top:20px; border-top:1px solid var(--border) }
 .progress-form h3 { margin:0 0 14px; color:var(--text) }
