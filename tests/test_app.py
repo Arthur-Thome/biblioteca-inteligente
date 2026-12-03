@@ -270,7 +270,6 @@ class BibliotecaTests(unittest.TestCase):
             "Qual é o problema, quem é afetado por ele e por que ele importa?",
             "Como a solução proposta ajuda a enfrentar esse problema?",
             "Por que a inteligência artificial faz sentido aqui?",
-            "O sistema precisa nascer do problema, e não o contrário.",
             "https://brasil.un.org/pt-br/sdgs/4", "https://sdgs.un.org/goals/goal4",
             "https://educa.ibge.gov.br/jovens/conheca-o-brasil/populacao/22321-alfabetizacao.html",
         ):

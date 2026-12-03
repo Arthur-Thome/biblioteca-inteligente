@@ -32,10 +32,6 @@ button {
 a {
   color:var(--accent)
 }
-button:focus-visible,input:focus-visible,label:focus-within {
-  outline:2px solid var(--accent);
-  outline-offset:3px
-}
 /* CABEÇALHO E APRESENTAÇÃO: largura do conteúdo, marca, hierarquia tipográfica e hero. */
 .page {
   max-width:1120px;
